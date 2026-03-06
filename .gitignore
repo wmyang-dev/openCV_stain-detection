@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+#ignore folders
+0experimental result_ver.1/
+experimental result_ver.1/
+
+stain_Label/
+stain_Test/
+
+#ignore files
+pipeline.png
+mermaid flowchart.txt
